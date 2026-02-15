@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎓 Smart Student Dashboard</h1>
+
+<div class="container">
+
+  <!-- GPA -->
+  <div class="card">
+    <h2>GPA Calculator</h2>
+    <input id="marks" placeholder="Enter marks (0-100)">
+    <button onclick="calcGPA()">Calculate GPA</button>
+    <p id="gpaResult"></p>
+  </div>
+
+  <!-- Marks Manager -->
+  <div class="card">
+    <h2>Marks Manager</h2>
+    <input id="subject" placeholder="Subject name">
+    <input id="score" placeholder="Marks">
+    <button onclick="addMarks()">Add</button>
+    <ul id="marksList"></ul>
+  </div>
+
+  <!-- Weekly Planner -->
+  <div class="card">
+    <h2>Weekly Planner</h2>
+    <textarea id="planner" placeholder="Write your plan..."></textarea>
+    <button onclick="savePlanner()">Save</button>
+  </div>
+
+  <!-- Deadlines -->
+  <div class="card">
+    <h2>Deadline Reminder</h2>
+    <input id="deadlineText" placeholder="Task">
+    <input type="date" id="deadlineDate">
+    <button onclick="addDeadline()">Add</button>
+    <ul id="deadlineList"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
